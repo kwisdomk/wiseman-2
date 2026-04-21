@@ -1,0 +1,6 @@
+{
+  "name": "WiseMan",
+  "description": "A graph-based personal execution operating system for scoring, drift detection, and automated priority nudges.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
